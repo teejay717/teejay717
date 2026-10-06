@@ -1,52 +1,102 @@
 <div align="center">
 
 # Terenz Jahred Dantes
-### Computer Science Student · Student Developer
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=100&color=248CF7&center=true&vCenter=true&width=500&lines=Building+Full-stack+Applications;Learning+Backend+Architecture;Designing+Relational+Databases)](https://git.io/typing-svg)
+### `DevOps` · `Backend` · `SAMAHAN SysDev`
 
-Second-year Computer Science student focused on building purposeful, well-structured software.
-Currently deepening my understanding of backend architecture, relational database design, and cloud integrations.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/terenz-jahred-dantes-19296039a/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tdantes@addu.edu.ph)
+<a href="https://www.terenzdantes.app/"><img src="https://img.shields.io/badge/PORTFOLIO-terenzdantes.app-00E599?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="https://www.linkedin.com/in/terenz-jahred-dantes-19296039a/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:tdantes@addu.edu.ph"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
 ---
 
-## Tech Stack
+## About
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **Frameworks** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) |
-| **Databases & ORM** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Drizzle](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black) |
-| **Auth & Validation** | ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white) |
-| **Infrastructure** | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Neon](https://img.shields.io/badge/Neon_DB-00E599?style=flat-square&logo=neon&logoColor=black) ![Upstash](https://img.shields.io/badge/Upstash_Redis-00E9A3?style=flat-square&logo=upstash&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+```ts
+const terenz = {
+  school: "Ateneo de Davao University",
+  year: "2nd year BS Computer Science",
+  role: ["DevOps Engineer", "Backend Developer"],
+  org: "SAMAHAN Systems Development",
+  base: "Davao City, PH (UTC+8)",
+  focus: ["backend architecture", "relational DB design", "cloud & CI/CD"],
+  currently: {
+    building: "Social Sciences Cluster website (Next.js + Payload CMS + Supabase)",
+    learning: "Staging deployments, AWS Cloud Practitioner, AWS AI Practitioner",
+  },
+  funFact: "I design the schema before I touch the UI.",
+} as const;
+```
+
+---
+
+## Right Now
+
+<table align="center" width="100%">
+  <tr>
+    <th align="center" width="33%">Building</th>
+    <th align="center" width="33%">Learning</th>
+    <th align="center" width="33%">Goal</th>
+  </tr>
+  <tr>
+    <td align="center">Cluster site backend</td>
+    <td align="center">Staging deployment & DevOps</td>
+    <td align="center">Ship under time pressure</td>
+  </tr>
+  <tr>
+    <td align="center">Internal SAMAHAN systems</td>
+    <td align="center">AWS CCP + AI Practitioner</td>
+    <td align="center">Pass both AWS exams</td>
+  </tr>
+</table>
+
+---
+
+## Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,nestjs,express,postgres,mongodb,redis,prisma,supabase,vercel,githubactions,aws&perline=7" alt="Tech stack"/>
+
+</div>
 
 ---
 
 ## Projects
 
-| Project | Stack | What I Built | Links |
-|---|---|---|---|
-| **Klee**<br><sub>AI Household Manager</sub> | Next.js · TypeScript · Drizzle · Neon Postgres · Clerk · Upstash Redis · Gemini | • Gemini function calling for natural-language task handling<br>• Relational schema design with end-to-end type safety<br>• Cron jobs for overdue chores/expenses + email notifications<br>• Rate limiting with Upstash Redis | [Repo](https://github.com/teejay717/klee-app) · [Live](https://klee-app-rust.vercel.app/) |
-| **Rental Property Management API**<br><sub>REST Backend</sub> | NestJS · TypeScript · Prisma · PostgreSQL · JWT · Swagger | • RBAC (ADMIN/OWNER/TENANT) + ownership authorization across relations<br>• Prisma transactions for lease lifecycle + unit status updates<br>• DTO validation + fully documented Swagger endpoints | [Repo](https://github.com/teejay717/samahan-rental-api) |
-| **Tipid**<br><sub>Budget Tracker</sub> | React · Node.js · Express · MongoDB · JWT | • Custom JWT auth + bcrypt password hashing<br>• Dashboard charts and spending insights via Recharts<br>• Split deployment (Vercel frontend + Render backend) | [Repo](https://github.com/teejay717/tipid-budget-tracker) |
+<div align="center">
 
-## GitHub Stats
+<a href="https://github.com/teejay717/klee-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=teejay717&repo=klee-app&theme=tokyonight&hide_border=true" width="31%"/></a>
+<a href="https://github.com/teejay717/samahan-rental-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=teejay717&repo=samahan-rental-api&theme=tokyonight&hide_border=true" width="31%"/></a>
+<a href="https://github.com/teejay717/tipid-budget-tracker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=teejay717&repo=tipid-budget-tracker&theme=tokyonight&hide_border=true" width="31%"/></a>
+
+</div>
+
+| Project | What it does | Key tech |
+| :--- | :--- | :--- |
+| **[Klee](https://github.com/teejay717/klee-app)** · [live](https://klee-app-rust.vercel.app/) | AI household manager: natural-language tasks via Gemini function calling, cron alerts, rate limiting | Next.js · Drizzle · Neon · Clerk · Upstash |
+| **[Rental API](https://github.com/teejay717/samahan-rental-api)** | REST backend with RBAC (Admin/Owner/Tenant) and transactional lease lifecycle | NestJS · Prisma · PostgreSQL · Swagger |
+| **[Tipid](https://github.com/teejay717/tipid-budget-tracker)** | Budget tracker with custom JWT auth and spending charts | React · Express · MongoDB |
+
+---
+
+## Stats
 
 <div align="center">
 
-![Terenz's GitHub Stats](https://github-readme-stats.vercel.app/api?username=teejay717&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
+<img src="https://github-readme-stats.vercel.app/api?username=teejay717&show_icons=true&rank_icon=github&hide_border=true&include_all_commits=true&count_private=true&theme=transparent&title_color=58a6ff&text_color=ffffff&icon_color=58a6ff&ring_color=58a6ff" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=teejay717&layout=compact&langs_count=6&hide_border=true&theme=transparent&title_color=58a6ff&text_color=ffffff" height="165"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=teejay717&layout=compact&theme=dark&hide_border=true&langs_count=6)
+<img src="https://streak-stats.demolab.com/?user=teejay717&hide_border=true&background=00000000&ring=58a6ff&fire=58a6ff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=58a6ff&sideLabels=ffffff&dates=9ca3af" width="50%"/>
 
 </div>
 
 ---
 
 <div align="center">
-<sub>Always learning — currently focused on backend architecture and systems design.</sub>
+
+**Reach me:** [tdantes@addu.edu.ph](mailto:tdantes@addu.edu.ph)
+
 </div>
